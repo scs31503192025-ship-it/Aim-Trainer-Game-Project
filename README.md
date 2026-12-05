@@ -23,21 +23,25 @@ Players can test their aiming skills by clicking randomly generated targets whil
 ## Game Features
 
 ### 1. Basic Game Structure
+
 - Username input.
 - Random target generation.
 - Interactive targets.
 - Automatic target repositioning.
 
 ### 2. Game Modes
+
 - Take-Out Mode.
 - Agility Mode.
 
 ### 3. Difficulty Levels
+
 - Easy.
 - Normal.
 - Hard.
 
 ### 4. Performance Tracking
+
 - Successful targets.
 - Missed targets.
 - Accuracy percentage.
@@ -45,6 +49,7 @@ Players can test their aiming skills by clicking randomly generated targets whil
 - Average time per target.
 
 ### 5. Additional Features
+
 - Leaderboard.
 - Personal best records.
 - Sound effects.
@@ -82,3 +87,7 @@ This project is developed collaboratively by three group members.
 ## Project Purpose
 
 This project is developed as part of a programming assignment to demonstrate practical application of HTML, CSS and JavaScript in developing an interactive browser-based game.
+
+## Live
+
+🔗 https://scs31503192025-ship-it.github.io/Aim-Trainer-Game-Project/
