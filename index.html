@@ -1,80 +1,89 @@
-\<!DOCTYPE html>
+\
+<!DOCTYPE html>
 
-\<html lang="en"> \<head>     \<meta charset="UTF-8">     \<meta name="viewport" content="width=device-width, initial-scale=1.0">     \<title>Aim Trainer Game\</title>     \<link rel="stylesheet" href="style.css"> \</head>
+\<html lang="en"> \
 
-\<body>
+<head> \
+    <meta charset="UTF-8"> \
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> \<title>Aim Trainer Game\</title> \
+    <link rel="stylesheet" href="style.css"> \
+</head>
 
-```
-<header>
-    <h1>🎯 AIM TRAINER</h1>
-    <p>Train your aim. Improve your speed. Become precise.</p>
-</header>
+\
 
-<main>
+<body>
 
-    <section class="welcome-box" id="welcomeScreen">
+    ```
+    <header>
+        <h1>🎯 AIM TRAINER</h1>
+        <p>Train your aim. Improve your speed. Become precise.</p>
+    </header>
 
-        <h2>Welcome to Aim Trainer</h2>
+    <main>
 
-        <p>Enter your username to begin your training.</p>
+        <section class="welcome-box" id="welcomeScreen">
 
-        <input
-            type="text"
-            id="username"
-            placeholder="Enter your username"
-        >
+            <h2>Welcome to Aim Trainer</h2>
 
-        <h3>Select Game Mode</h3>
+            <p>Enter your username to begin your training.</p>
 
-        <select id="gameMode">
-            <option value="takeout">Take-Out Mode</option>
-            <option value="agility">Agility Mode</option>
-        </select>
+            <input type="text" id="username" placeholder="Enter your username">
 
-        <h3>Select Difficulty</h3>
+            <h3>Select Game Mode</h3>
 
-        <select id="difficulty">
-            <option value="easy">Easy</option>
-            <option value="normal">Normal</option>
-            <option value="hard">Hard</option>
-        </select>
+            <select id="gameMode">
+                <option value="takeout">Take-Out Mode</option>
+                <option value="agility">Agility Mode</option>
+            </select>
 
-        <button id="startButton" onclick="startGame()">START GAME</button>
+            <h3>Select Difficulty</h3>
 
-    </section>
+            <select id="difficulty">
+                <option value="easy">Easy</option>
+                <option value="normal">Normal</option>
+                <option value="hard">Hard</option>
+            </select>
 
-    <section class="game-section" id="gameScreen" hidden>
+            <button id="startButton" onclick="startGame()">START GAME</button>
 
-        <div class="game-info">
+        </section>
 
-            <h2>Good luck, <span id="playerName"></span>!</h2>
+        <section class="game-section" id="gameScreen" hidden>
 
-            <p>Game Mode: <span id="currentMode"></span></p>
+            <div class="game-info">
 
-            <p>Difficulty: <span id="currentDifficulty"></span></p>
+                <h2>Good luck, <span id="playerName"></span>!</h2>
 
-            <p>Targets Hit: <span id="hits">0</span></p>
+                <p>Game Mode: <span id="currentMode"></span></p>
 
-        </div>
+                <p>Difficulty: <span id="currentDifficulty"></span></p>
 
-        <div id="gameArea">
+                <p>Targets Hit: <span id="hits">0</span></p>
 
-            <button id="target" aria-label="Target"></button>
+            </div>
 
-        </div>
+            <p id="countdown">02:00</p>
 
-        <button id="stopButton" onclick="endGame()">STOP GAME</button>
+            <div id="gameArea">
 
-    </section>
+                <button id="target" aria-label="Target"></button>
 
-</main>
+            </div>
 
-<footer>
-    <p>© 2026 Aim Trainer Game | Improve Your Accuracy</p>
-</footer>
+            <button id="stopButton" onclick="endGame()">STOP GAME</button>
 
-<script src="script.js"></script>
-```
+        </section>
 
-\</body> \</html>
+    </main>
 
+    <footer>
+        <p>© 2026 Aim Trainer Game | Improve Your Accuracy</p>
+    </footer>
+
+    <script src="script.js"></script>
+    ```
+
+    \
+</body> \
+
+</html>
