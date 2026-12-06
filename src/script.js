@@ -89,7 +89,7 @@ function startGame() {
 
   gameRunning = true;
   roundStartTime = Date.now();
-  timerInterval = setInterval(updateCount, 1000);
+  timeInterval = setInterval(updateCount, 1000);
 
   // DIFFICULTY LEVELS
   let agilitySpeed = 1200;
@@ -132,12 +132,17 @@ function moveTarget() {
 }
 
 // CLICK TARGET
-target.addEventListener("click", function () {
+target.addEventListener("click", function (e) {
+  e.stopPropagation(); // Prevent triggering gameArea miss listener
   if (!gameRunning) return;
 
   hits++;
   updateStatsHUD();
 
+  if (typeof AudioFX !== "undefined") AudioFX.playHit();
+  if (typeof triggerHitPop === "function") triggerHitPop();
+
+  // Reset agility auto-move timer on hit so the next target gets a full window
   const mode = document.getElementById("gameMode").value;
   if (mode === "agility") {
     clearInterval(agilityInterval);
