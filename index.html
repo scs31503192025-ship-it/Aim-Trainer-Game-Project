@@ -44,7 +44,48 @@
                 <option value="hard">Hard</option>
             </select>
 
+            <label class="sound-option">
+                <input type="checkbox" id="sound-toggle" checked>
+                Enable Sound Effects
+            </label>
+
             <button id="startButton" onclick="startGame()">START GAME</button>
+
+            <div class="stats-panel" id="results-screen">
+                <h3 id="results-title">Last Session Results</h3>
+                <div id="results-summary">No session recorded yet.</div>
+
+                <h3>Personal Bests</h3>
+                <div id="personal-best-box"></div>
+
+                <h3>Leaderboard</h3>
+                <div class="filter-row">
+                    <select id="leaderboard-mode-filter">
+                        <option value="all">All Modes</option>
+                        <option value="takeout">Take-Out</option>
+                        <option value="agility">Agility</option>
+                    </select>
+                    <select id="leaderboard-diff-filter">
+                        <option value="all">All Difficulties</option>
+                        <option value="easy">Easy</option>
+                        <option value="normal">Normal</option>
+                        <option value="hard">Hard</option>
+                    </select>
+                </div>
+                <div id="leaderboard-list"></div>
+
+                <h3>Recent History</h3>
+                <div id="session-history-list"></div>
+
+                <button id="clear-data-btn" type="button" class="secondary-btn">Clear Saved Data</button>
+            </div>
+
+            <div id="dev-controls" class="stats-panel" hidden>
+                <h3>Dev Test Controls</h3>
+                <button id="test-hit-btn" type="button">Test Hit</button>
+                <button id="test-miss-btn" type="button">Test Miss</button>
+                <button id="sim-session-btn" type="button">Simulate Session</button>
+            </div>
 
         </section>
 
@@ -58,7 +99,11 @@
 
                 <p>Difficulty: <span id="currentDifficulty"></span></p>
 
-                <p>Targets Hit: <span id="hits">0</span></p>
+                <p>
+                    Hits: <span id="hits">0</span> |
+                    Misses: <span id="misses">0</span> |
+                    Accuracy: <span id="accuracy">100.0%</span>
+                </p>
 
             </div>
 
